@@ -1,0 +1,486 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		3219ABCBCFA7FAC12A567ABB /* BluetoothAuthorizationState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9FF18965301D831C2FEBDED0 /* BluetoothAuthorizationState.swift */; };
+		3C5C70AF64D0AFDB510DC951 /* BluetoothScannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E3312B5BD5EA119BAD752A2 /* BluetoothScannerView.swift */; };
+		596419FF0A5F832E8FB616EE /* LiveBluetoothScannerService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43F86FDAFBC087590AE8115C /* LiveBluetoothScannerService.swift */; };
+		BADB7D90D38D14E2548E719F /* BeaconScoutApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26B70656320C5D2931C9C064 /* BeaconScoutApp.swift */; };
+		D42002FBC9F8CC20C22D6B7C /* BluetoothScannerViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C6855924627FE8E8DB3A34C /* BluetoothScannerViewModelTests.swift */; };
+		E39AC4350135BB24FB24701C /* BluetoothPeripheral.swift in Sources */ = {isa = PBXBuildFile; fileRef = A697E85AE674008D7C0C862D /* BluetoothPeripheral.swift */; };
+		ED3ADE8A3DF5D2C2B7411E70 /* BluetoothScannerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBAED1E28E20C5A9E1E3A97F /* BluetoothScannerViewModel.swift */; };
+		FA13A37F6EA5EDA2F720C22E /* BluetoothScanningServicing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 65D6B8513CC80DA4B469EC20 /* BluetoothScanningServicing.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		B9CFC008889B6538E40B3388 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2004F0E9C7359EF9E6DD3CCB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 00BAE3A63650FCB6C148819F;
+			remoteInfo = BeaconScoutApp;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		26B70656320C5D2931C9C064 /* BeaconScoutApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BeaconScoutApp.swift; sourceTree = "<group>"; };
+		2C6855924627FE8E8DB3A34C /* BluetoothScannerViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BluetoothScannerViewModelTests.swift; sourceTree = "<group>"; };
+		2E3312B5BD5EA119BAD752A2 /* BluetoothScannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BluetoothScannerView.swift; sourceTree = "<group>"; };
+		43F86FDAFBC087590AE8115C /* LiveBluetoothScannerService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveBluetoothScannerService.swift; sourceTree = "<group>"; };
+		65D6B8513CC80DA4B469EC20 /* BluetoothScanningServicing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BluetoothScanningServicing.swift; sourceTree = "<group>"; };
+		693D2C37A3654A3E5F23DDC9 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		9FF18965301D831C2FEBDED0 /* BluetoothAuthorizationState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BluetoothAuthorizationState.swift; sourceTree = "<group>"; };
+		A697E85AE674008D7C0C862D /* BluetoothPeripheral.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BluetoothPeripheral.swift; sourceTree = "<group>"; };
+		C25553C8D522C9208DCDB78A /* BeaconScoutAppTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = BeaconScoutAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		DBD8B8ABFCEF220B3475EF5B /* BeaconScoutApp.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = BeaconScoutApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FBAED1E28E20C5A9E1E3A97F /* BluetoothScannerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BluetoothScannerViewModel.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0C19131F3CEDCD19F0E2981E /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				2C6855924627FE8E8DB3A34C /* BluetoothScannerViewModelTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		106B999046B2B43BF50A3E9D /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				195788D17EBC634C7DC98DB1 /* App */,
+				2C42AC844520DC6C876F5639 /* Feature */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		195788D17EBC634C7DC98DB1 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				26B70656320C5D2931C9C064 /* BeaconScoutApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		24CEC6973B2277FB118F36A7 /* BluetoothScanner */ = {
+			isa = PBXGroup;
+			children = (
+				BC3D1A3142D58D36989669B1 /* Model */,
+				71FDFC727D25190B64055385 /* Service */,
+				E01AFA117B12EE91F855482E /* View */,
+				A44AF799986B7B72FB39B4D4 /* ViewModel */,
+			);
+			path = BluetoothScanner;
+			sourceTree = "<group>";
+		};
+		2C42AC844520DC6C876F5639 /* Feature */ = {
+			isa = PBXGroup;
+			children = (
+				24CEC6973B2277FB118F36A7 /* BluetoothScanner */,
+			);
+			path = Feature;
+			sourceTree = "<group>";
+		};
+		30C75065A8612ED9506B3966 = {
+			isa = PBXGroup;
+			children = (
+				E8C548AAE08FB56F2480516A /* Resources */,
+				106B999046B2B43BF50A3E9D /* Sources */,
+				0C19131F3CEDCD19F0E2981E /* Tests */,
+				4422B23F66481CE6E47C7B66 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		4422B23F66481CE6E47C7B66 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				DBD8B8ABFCEF220B3475EF5B /* BeaconScoutApp.app */,
+				C25553C8D522C9208DCDB78A /* BeaconScoutAppTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		71FDFC727D25190B64055385 /* Service */ = {
+			isa = PBXGroup;
+			children = (
+				65D6B8513CC80DA4B469EC20 /* BluetoothScanningServicing.swift */,
+				43F86FDAFBC087590AE8115C /* LiveBluetoothScannerService.swift */,
+			);
+			path = Service;
+			sourceTree = "<group>";
+		};
+		A44AF799986B7B72FB39B4D4 /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				FBAED1E28E20C5A9E1E3A97F /* BluetoothScannerViewModel.swift */,
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
+		BC3D1A3142D58D36989669B1 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				9FF18965301D831C2FEBDED0 /* BluetoothAuthorizationState.swift */,
+				A697E85AE674008D7C0C862D /* BluetoothPeripheral.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		E01AFA117B12EE91F855482E /* View */ = {
+			isa = PBXGroup;
+			children = (
+				2E3312B5BD5EA119BAD752A2 /* BluetoothScannerView.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		E8C548AAE08FB56F2480516A /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				693D2C37A3654A3E5F23DDC9 /* Info.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		00BAE3A63650FCB6C148819F /* BeaconScoutApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FF41D771709F3CFCB3FE109E /* Build configuration list for PBXNativeTarget "BeaconScoutApp" */;
+			buildPhases = (
+				D6AE3C2300B8CC4B01029636 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BeaconScoutApp;
+			packageProductDependencies = (
+			);
+			productName = BeaconScoutApp;
+			productReference = DBD8B8ABFCEF220B3475EF5B /* BeaconScoutApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+		178B7B247EE6E2C63EEB650A /* BeaconScoutAppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2F5216876A3BE505906B22C9 /* Build configuration list for PBXNativeTarget "BeaconScoutAppTests" */;
+			buildPhases = (
+				3DFE8943892DAAB3F846E727 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				44CBD2C36778FD1FAC2033E6 /* PBXTargetDependency */,
+			);
+			name = BeaconScoutAppTests;
+			packageProductDependencies = (
+			);
+			productName = BeaconScoutAppTests;
+			productReference = C25553C8D522C9208DCDB78A /* BeaconScoutAppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		2004F0E9C7359EF9E6DD3CCB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					00BAE3A63650FCB6C148819F = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					178B7B247EE6E2C63EEB650A = {
+						DevelopmentTeam = "";
+					};
+				};
+			};
+			buildConfigurationList = 0FC80A49DE50C4B633C521C2 /* Build configuration list for PBXProject "BeaconScout" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 30C75065A8612ED9506B3966;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				00BAE3A63650FCB6C148819F /* BeaconScoutApp */,
+				178B7B247EE6E2C63EEB650A /* BeaconScoutAppTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3DFE8943892DAAB3F846E727 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D42002FBC9F8CC20C22D6B7C /* BluetoothScannerViewModelTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D6AE3C2300B8CC4B01029636 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BADB7D90D38D14E2548E719F /* BeaconScoutApp.swift in Sources */,
+				3219ABCBCFA7FAC12A567ABB /* BluetoothAuthorizationState.swift in Sources */,
+				E39AC4350135BB24FB24701C /* BluetoothPeripheral.swift in Sources */,
+				3C5C70AF64D0AFDB510DC951 /* BluetoothScannerView.swift in Sources */,
+				ED3ADE8A3DF5D2C2B7411E70 /* BluetoothScannerViewModel.swift in Sources */,
+				FA13A37F6EA5EDA2F720C22E /* BluetoothScanningServicing.swift in Sources */,
+				596419FF0A5F832E8FB616EE /* LiveBluetoothScannerService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		44CBD2C36778FD1FAC2033E6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 00BAE3A63650FCB6C148819F /* BeaconScoutApp */;
+			targetProxy = B9CFC008889B6538E40B3388 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		4216BFDEEFD2AF29625484B1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		5C51DCAE8B95C7134FA6AE7E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ryankaya.beaconscout.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BeaconScoutApp.app/BeaconScoutApp";
+			};
+			name = Release;
+		};
+		9AD347BD43DF8C9B4B9587DA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ryankaya.beaconscout.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BeaconScoutApp.app/BeaconScoutApp";
+			};
+			name = Debug;
+		};
+		9F31BF6EE04AE1267CDCC556 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ryankaya.beaconscout;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D1787428B51B2078E43EEF1A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ryankaya.beaconscout;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		DEACD668B978D2D42196E3B3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0FC80A49DE50C4B633C521C2 /* Build configuration list for PBXProject "BeaconScout" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4216BFDEEFD2AF29625484B1 /* Debug */,
+				DEACD668B978D2D42196E3B3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		2F5216876A3BE505906B22C9 /* Build configuration list for PBXNativeTarget "BeaconScoutAppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9AD347BD43DF8C9B4B9587DA /* Debug */,
+				5C51DCAE8B95C7134FA6AE7E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		FF41D771709F3CFCB3FE109E /* Build configuration list for PBXNativeTarget "BeaconScoutApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9F31BF6EE04AE1267CDCC556 /* Debug */,
+				D1787428B51B2078E43EEF1A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 2004F0E9C7359EF9E6DD3CCB /* Project object */;
+}
