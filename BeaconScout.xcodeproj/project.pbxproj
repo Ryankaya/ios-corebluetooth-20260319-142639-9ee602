@@ -3,7 +3,7 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 77;
+	objectVersion = 63;
 	objects = {
 
 /* Begin PBXBuildFile section */
@@ -37,7 +37,7 @@
 		9FF18965301D831C2FEBDED0 /* BluetoothAuthorizationState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BluetoothAuthorizationState.swift; sourceTree = "<group>"; };
 		A697E85AE674008D7C0C862D /* BluetoothPeripheral.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BluetoothPeripheral.swift; sourceTree = "<group>"; };
 		C25553C8D522C9208DCDB78A /* BeaconScoutAppTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = BeaconScoutAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		DBD8B8ABFCEF220B3475EF5B /* BeaconScoutApp.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = BeaconScoutApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DBD8B8ABFCEF220B3475EF5B /* BeaconScoutApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BeaconScoutApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		FBAED1E28E20C5A9E1E3A97F /* BluetoothScannerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BluetoothScannerViewModel.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -195,7 +195,6 @@
 				LastUpgradeCheck = 1430;
 				TargetAttributes = {
 					00BAE3A63650FCB6C148819F = {
-						DevelopmentTeam = "";
 						ProvisioningStyle = Automatic;
 					};
 					178B7B247EE6E2C63EEB650A = {
@@ -213,7 +212,6 @@
 			);
 			mainGroup = 30C75065A8612ED9506B3966;
 			minimizedProjectReferenceProxies = 1;
-			preferredProjectObjectVersion = 77;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
@@ -362,6 +360,7 @@
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = N3X2H33TR7;
 				INFOPLIST_FILE = Resources/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -381,6 +380,7 @@
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = N3X2H33TR7;
 				INFOPLIST_FILE = Resources/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
